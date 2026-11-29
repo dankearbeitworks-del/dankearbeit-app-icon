@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>ダンケアーバイト 評価管理</title>
+  <title>ダンケアーバイト 業務管理</title>
 
   <link rel="icon" type="image/png" href="./dankearbeit-icon-192.png">
   <link rel="apple-touch-icon" href="./dankearbeit-icon-180.png">
@@ -13,7 +12,7 @@
 
   <meta name="theme-color" content="#ffffff">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="評価管理">
+  <meta name="apple-mobile-web-app-title" content="業務管理">
 
   <style>
     body {
@@ -52,14 +51,21 @@
 
     .button {
       display: block;
-      margin-top: 30px;
+      margin-top: 20px;
       padding: 16px;
-      background: #315caa;
       color: white;
       text-decoration: none;
       border-radius: 10px;
       font-size: 17px;
       font-weight: bold;
+    }
+
+    .evaluation-button {
+      background: #315caa;
+    }
+
+    .shift-button {
+      background: #32865b;
     }
   </style>
 </head>
@@ -71,11 +77,16 @@
 
     <h1>ダンケアーバイト</h1>
 
-    <p>利用者別 勤務評価管理システム</p>
+    <p>業務管理システム</p>
 
-    <a class="button"
+    <a class="button evaluation-button"
        href="https://script.google.com/macros/s/AKfycbxxDtvMPtxUZ8EC7tKi3w1jNRWUKBPPEl5VGI0JiZ52VpW1UfRc31bYIvaT_hRJD3-1Eg/exec">
       評価管理システムを開く
+    </a>
+
+    <a class="button shift-button"
+       href="https://script.google.com/macros/s/AKfycbyB7UKTQmGDAbiCt1huPVi7oAvhJ0zoTvYQd0RjZMvBC6aNgAhu1LRKWrGvntbXs4B5Lg/exec">
+      スタッフシフト管理を開く
     </a>
 
   </div>
